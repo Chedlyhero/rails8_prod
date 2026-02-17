@@ -1,0 +1,9 @@
+<div data-controller="articles">
+    <input type="text" data-posts-target='name'>
+
+    <button data-action="click->posts#greet">Greet</button>
+
+    <span data-posts-target='output'></span>
+    <div><%=  %></div>
+    <div><%= ENV['HOST_NAME'] && Rails.application.credentials.dig(:HOST_NAME) %></div>
+</div>
